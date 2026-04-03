@@ -1,0 +1,251 @@
+RTENO,LiDAR,Complete,Projection,State,Notes,StartDate,EndDate,Mission,Verdict
+2010,Y,Y,Y,AL,,12/10/20,1/17/21,AL_17County_2020_B20,Y
+2012,Y,Y,Y,AL,,12/10/20,1/17/21,AL_17County_2020_B20,Y
+2014,Y,Y,Y,AL,,2/22/17,4/30/17,AL_25_County_Lidar_2017_B17,Y
+2016,Y,N,Y,AL,"Missing middle, Naming Issues (AL): Incomplete name",12/2/16,3/15/17,AL_AGIO_6_County_Lidar_2016_B16,N
+2021,Y,Y,Y,AL,,12/10/20,1/17/21,AL_17County_2020_B20,Y
+2029,Y,Y,Y,AL,,2/25/17,4/2/17,AL_25_County_Lidar_2017_B17,Y
+2045,Y,N,Y,AL,"Missing middle, Naming Issues (AL): Incomplete name",12/2/16,3/15/17,AL_AGIO_6_County_Lidar_2016_B16,N
+2053,Y,Y,Y,AL,,1/2/18,1/19/18,AL_25_County_Lidar_2017_B17,Y
+2055,Y,Y,Y,AL,,3/17/17,3/22/17,AL_25_County_Lidar_2017_B17,Y
+2059,Y,Y,Y,AL,,12/2/16,3/15/17,AL_AGIO_6_County_Lidar_2016_B16,Y
+2111,Y,Y,Y,AL,,12/10/20,1/17/21,AL_17County_2020_B20,Y
+2201,Y,N,Y,AL,"Missing middle, Naming Issues (AL): Incomplete name",12/2/16,3/15/17,AL_AGIO_6_County_Lidar_2016_B16,N
+2205,Y,Y,Y,AL,,12/2/16,2/15/17,AL_25_County_Lidar_2017_B17,Y
+2214,Y,Y,Y,AL,,1/2/18,1/19/18,AL_25_County_Lidar_2017_B17,Y
+2215,Y,Y,Y,AL,,3/19/17,12/18/18,AL_25_County_Lidar_2017_B17,Y
+2216,Y,N,N,GA,"Edge missing: Other LiDAR availible as backup, Projection issue: Overlap",2/2/20,3/28/20,AL_25_County_Lidar_2017_B17,Y
+6058,Y,Y,N,AZ,Projection Issue: Gaps,8/10/18,9/7/18,AZ_VerdeKaibab_2018_B18,Y
+6065,Y,Y,Y,CA,,1/11/18,2/24/19,CA_AZ_FEMA_R9_Lidar_2017_D18,Y
+6079,Y,Y,N,AZ,Projection Issue: Gaps,8/10/18,9/7/18,AZ_VerdeKaibab_2018_B18,Y
+7013,Y,Y,Y,AR,,1/20/17,3/27/17,AR_Ouachita_FEMA_R6_Lidar_2016_D17,Y
+7015,Y,Y,Y,AR,,1/20/17,3/26/17,AR_Ouachita_FEMA_R6_Lidar_2016_D17,Y
+7026,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+7027,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+7028,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+7111,Y,Y,Y,AR,,1/20/17,3/26/17,AR_Ouachita_FEMA_R6_Lidar_2016_D17,Y
+7902,Y,Y,Y,AR,,1/20/17,3/26/17,AR_Ouachita_FEMA_R6_Lidar_2016_D17,Y
+14006,Y,Y,N,CA,Projection Issue: Overlap,8/21/18,1/24/19,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14013,Y,Y,N,CA,"Projection Issue: Gaps, Other LiDAR availible (with edge missing)",7/14/18,8/20/18,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14022,Y,Y,Y,CA,,6/27/20,7/9/20,CA_SouthernSierra_2020_B20,Y
+14071,Y,Y,N,CA,"Projection Issue: Gaps, Other LiDAR availible",12/1/17,4/24/18,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14078,Y,Y,N,CA,"Projection Issue: Gaps, Other LiDAR availible",7/7/18,9/20/18,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14095,Y,Y,Y,CA,,10/21/19,3/5/20,CA_UpperSouthAmerican_Eldorado_2019_B19,Y
+14185,Y,Y,N,CA,"Projection Issue: Gaps, Other LiDAR availible",7/14/18,8/20/18,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14194,Y,Y,Y,CA,,3/22/20,4/15/20,CA_SantaCruzCounty_2020_A20,Y
+14417,Y,Y,N,CA,"Projection Issue: Gaps, Other LiDAR availible",7/14/18,8/20/18,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14418,Y,Y,N,CA,"Projection Issue: Gaps, Other LiDAR availible (with edge missing)",7/14/18,8/20/18,CA_NoCAL_3DEP_Supp_Funding_2018_D18,Y
+14419,Y,Y,Y,CA,,10/21/19,3/5/20,CA_UpperSouthAmerican_Eldorado_2019_B19,Y
+14420,Y,N,Y,CA,Edge missing: Other LiDAR availible as backup,10/21/19,3/5/20,CA_SierraNevada_B22,Y
+17034,Y,Y,Y,CO,,6/20/20,8/28/21,CO_NorthwestCO_2020_D20,Y
+17040,Y,Y,Y,CO,,5/28/16,10/7/16,CO_Central_and_WesternCO_2016_A16,Y
+17052,Y,Y,N,CO,Projection Issue: Overlap,11/3/18,9/24/19,CO_Southwest_NRCS_2018_D18,Y
+17154,Y,Y,Y,CO,,6/28/20,9/6/20,CO_SanLuisJuanMiguel_2020_D20,Y
+17215,Y,Y,Y,CO,,5/28/20,10/4/20,CO_SanLuisJuanMiguel_2020_D20,Y
+17222,Y,Y,N,CO,Projection Issue: Overlap,11/3/18,9/24/19,CO_Southwest_NRCS_2018_D18,Y
+17224,Y,Y,Y,CO,,6/28/20,9/6/20,CO_SanLuisJuanMiguel_2020_D20,Y
+17322,Y,Y,N,CO,Projection Issue: Overlap,10/5/18,11/10/18,CO_Southwest_NRCS_2018_D18,Y
+17324,Y,Y,Y,CO,Route has a gap,6/28/20,9/6/20,CO_SanLuisJuanMiguel_2020_D20,Y
+18008,Y,N,Y,CT,Missing middle,3/19/16,4/13/16,CT_Statewide_C16,Y
+18009,Y,N,Y,CT,Missing middle,3/19/16,4/13/16,CT_Statewide_C16,Y
+25006,Y,Y,Y,FL,,2/5/18,4/25/18,FL_LeonCountyProcessing_2018_D18,Y
+25063,Y,Y,Y,FL,Slight offset on top edge,12/4/18,4/25/19,FL_Peninsular_2018_D18,?
+25113,Y,Y,Y,FL,,12/5/18,12/3/19,FL_Peninsular_FDEM_2018_D19_DRRA,Y
+25903,Y,Y,Y,FL,,12/4/18,4/25/19,FL_Peninsular_2018_D18,Y
+25917,Y,Y,Y,FL,,11/28/18,1/22/20,FL_Peninsular_FDEM_2018_D19_DRRA,Y
+27027,Y,Y,N,GA,Projection Issue: Overlap,1/28/19,4/24/19,GA_Statewide_2018_B18_DRRA,Y
+27030,Y,Y,N,GA,Projection Issue: Overlap,3/29/19,4/16/19,GA_Statewide_2018_B18_DRRA,Y
+27032,Y,Y,N,GA,Projection Issue: Overlap,11/28/18,1/28/19,GA_Statewide_2018_B18_DRRA,Y
+27037,Y,Y,N,GA,Projection Issue: Overlap,1/27/19,4/22/19,GA_Statewide_2018_B18_DRRA,Y
+27040,Y,Y,N,GA,Projection Issue: Overlap,3/23/19,4/24/19,GA_Statewide_2018_B18_DRRA,Y
+27046,Y,Y,N,GA,Projection Issue: Overlap,12/18/19,2/2/20,GA_Central_2019_B19,Y
+27047,Y,Y,N,GA,Projection Issue: Overlap,11/28/18,1/28/19,GA_Statewide_2018_B18_DRRA,Y
+27123,Y,Y,N,GA,Projection Issue: Overlap,1/8/20,1/29/20,GA_Central_2019_B19,Y
+33029,Y,N,Y,ID,Missing middle: Present with filtering,11/9/19,10/2/20,ID_NorthernID_2019_D19,Y
+34080,Y,Y,Y,IL,,3/5/20,12/10/20,IL_HicksDome_FluorsparDistrict_2019_D19,Y
+35023,Y,Y,Y,IN,Doubled at edges with minor offset,3/5/17,4/21/18,IN_Indiana_Statewide_LiDAR_2017_B17,Y
+35038,Y,Y,Y,IN,,3/5/17,3/16/17,IN_Indiana_Statewide_LiDAR_2017_B17,Y
+35039,Y,Y,Y,IN,Offset boundary edge in middle,3/5/17,3/16/17,IN_Indiana_Statewide_LiDAR_2017_B17,?
+35040,Y,N,Y,IN,Missing half: Present in complete list,3/5/17,3/16/17,IN_Indiana_Statewide_LiDAR_2017_B17,?
+35900,Y,Y,Y,IN,Offset boundary edge in middle,4/13/17,3/23/19,IN_Indiana_Statewide_LiDAR_2017_B17,?
+39011,Y,Y,Y,KY,,12/15/16,4/2/17,KY_WestCentral_2017_C19,Y
+39117,Y,Y,Y,KY,Minor overlap,12/15/16,4/2/17,KY_WestCentral_2017_C19,Y
+39145,Y,Y,Y,KY,Minor overlap,12/15/16,4/2/17,KY_WestCentral_2017_C19,Y
+42027,Y,Y,Y,LA,,1/31/18,12/10/18,LA_Sabine_River_Lidar_2018_D18,Y
+42122,Y,Y,Y,LA,,2/2/18,3/21/18,LA_Sabine_River_Lidar_2018_D18,Y
+42137,Y,Y,Y,LA,,2/2/18,3/21/18,LA_Sabine_River_Lidar_2018_D18,Y
+44006,Y,Y,Y,NH,,4/6/16,5/24/18,NH_Umbagog_LiDAR_2016_D16,Y
+44016,Y,Y,Y,ME,,5/13/21,5/11/22,ME_MidCoast_2021_B21,Y
+44018,Y,Y,Y,ME,,5/13/21,5/11/22,ME_MidCoast_2021_B21,Y
+44021,Y,Y,Y,ME,,5/13/21,5/11/22,ME_MidCoast_2021_B21,Y
+44036,Y,Y,Y,ME,,4/5/16,5/21/16,ME_Western_ME_LiDAR_2016_B16,Y
+44134,Y,Y,Y,ME,,4/30/17,12/4/17,USGS_LPC_ME_Eastern_B1_2017_LAS_2019,Y
+46054,Y,Y,Y,MD,,12/4/21,12/21/21,MD_Western_2021_D21,Y
+47010,Y,Y,Y,MA,,3/20/21,4/24/21,MA_CentralEastern_2021_B21,Y
+47112,Y,Y,Y,MA,,3/20/21,4/24/21,MA_CentralEastern_2021_B21,Y
+49002,Y,Y,Y,MI,,5/15/18,10/24/18,MI_Ottawa_NF_2017_D17,Y
+49004,Y,N,Y,MI,Missing middle edge,5/26/19,6/7/21,MI_FEMA_2019_C19,Y
+49007,Y,Y,Y,MI,,5/2/20,6/28/20,MI_FEMA_2019_C19,Y
+49008,Y,Y,Y,MI,,5/15/18,10/24/18,MI_Ottawa_NF_2017_D17,Y
+49901,Y,Y,Y,MI,,5/15/18,10/24/18,MI_Ottawa_NF_2017_D17,Y
+49904,Y,Y,N,MI,Projection Issue: Overlap,11/1/18,11/30/18,MI_Hiawatha_NF_2018_D18,Y
+49908,Y,Y,Y,MI,,5/15/18,10/24/18,MI_Ottawa_NF_2017_D17,Y
+50032,Y,Y,Y,MN,,4/16/21,5/17/21,MN_RainyLake_2020_B20,Y
+50033,Y,Y,Y,MN,,9/22/18,10/22/18,MN_LakeCounty_2018_C20,Y
+50045,Y,Y,Y,MN,,4/16/21,5/17/21,MN_RainyLake_2020_B20,Y
+50071,Y,Y,Y,MN,,4/16/21,5/17/21,MN_RainyLake_2020_B20,Y
+51906,Y,N,Y,MS,Missing minor gap in middle,2/18/18,2/8/19,MS_Central_Delta_2018_D18,Y
+52004,Y,Y,Y,MO,,12/6/17,1/2/18,MO_FEMA_R7_South_2017_D18,Y
+52010,Y,Y,Y,MO,Small tiles on top (12/1/17-4/24/18),12/5/17,1/6/18,MO_FEMA_R7_North_2017_D18,Y
+52018,Y,Y,Y,MO,,12/1/17,4/24/18,USGS_LPC_MO_FEMAR7_North_A2_2017_LAS_2019,Y
+52020,Y,Y,Y,MO,,12/1/17,4/24/18,MO_FEMA_R7_North_2017_D18,Y
+53087,Y,Y,Y,MT,,7/16/22,9/17/22,MT_Statewide_Phase4_B22,Y
+53902,Y,Y,Y,MT,,10/19/19,8/26/20,MT_RavalliGraniteCusterPowder_2019_B19,Y
+58006,Y,N,Y,NH,Missing minor gap in middle: Present in non filtered list,11/16/19,4/23/20,NH_Coastal_2019_B19,Y
+58009,Y,Y,Y,NH,,11/16/19,4/23/20,NH_Coastal_2019_B19,Y
+59021,Y,Y,Y,NJ,,4/15/17,4/27/18,NJ_NW_New_Jersey_6_County_Lidar_2017_B17,Y
+59022,Y,Y,Y,NJ,,4/15/17,4/27/18,NJ_NW_New_Jersey_6_County_Lidar_2017_B17,Y
+60028,Y,Y,Y,NM,,12/10/18,4/29/19,NM_SouthEast_2018_D19,Y
+60060,Y,Y,Y,NM,,10/2/16,10/25/17,NM_North_Central_FEMA_R6_Lidar_2016_D17,Y
+60069,Y,Y,Y,NM,,11/20/18,6/6/19,NM_SouthCentral_2018_D19,Y
+60076,Y,Y,Y,NM,,11/20/18,5/27/19,NM_SouthCentral_2018_D19,Y
+61029,Y,Y,N,NY,Projection Issue: Overlap,4/13/19,9/24/20,NY_FEMAR2_Central_2018_D19,Y
+61033,Y,Y,N,NY,Projection Issue: Overlap,4/13/19,9/24/20,NY_FEMAR2_Central_2018_D19,Y
+61034,Y,Y,N,NY,Projection Issue: Overlap,4/13/19,9/24/20,NY_FEMAR2_Central_2018_D19,Y
+61039,Y,Y,N,NY,Projection Issue: Overlap,4/13/19,9/24/20,NY_FEMAR2_Central_2018_D19,Y
+61056,Y,N,Y,NY,Missing half,11/15/17,12/4/17,NY_SouthwestNY_2017_A17,?
+61072,Y,Y,Y,NY,,4/23/18,5/2/18,NY_CayugaOswegoCounties_2018_A18,Y
+61097,Y,Y,Y,NY,,11/12/16,5/11/17,NY_FEMA_R2_LiDAR_2016_D17,Y
+61098,Y,Y,Y,NY,,11/12/16,5/11/17,NY_FEMA_R2_LiDAR_2016_D17,Y
+61102,Y,Y,Y,NY,,11/12/16,5/11/17,NY_FEMA_R2_LiDAR_2016_D17,Y
+61121,Y,Y,N,NY,Projection Issue: Overlap,4/13/19,9/24/20,NY_FEMAR2_Central_2018_D19,Y
+63017,Y,Y,Y,NC,,3/16/16,3/30/16,NC_Phase_4_CentralWestNC_GEIGER_A16,Y
+63020,Y,Y,Y,NC,,3/9/17,4/8/17,NC_Phase5_2018_A18,Y
+63022,Y,Y,Y,NC,,3/13/17,4/10/17,NC_Phase5_2018_A18,Y
+63024,Y,N,Y,NC,"Very small edge missing, Weird double tiles: offset, Hurricane data, Other data avalible",12/16/19,2/23/20,NC_HurricaneFlorence_2020_D20,?
+63028,Y,Y,Y,NC,,2/27/16,10/30/17,NC_Phase4_2017_A17,Y
+63030,Y,Y,Y,NC,,3/11/17,4/11/17,NC_Phase5_2018_A18,Y
+63031,Y,Y,Y,NC,,3/5/17,3/24/17,NC_Phase5_2018_A18,Y
+63121,Y,Y,Y,NC,,2/14/17,4/10/17,NC_Phase5_2018_A18,Y
+63220,Y,Y,Y,NC,,2/14/17,4/10/17,NC_Phase5_2018_A18,Y
+63221,Y,Y,Y,NC,,2/11/17,4/8/17,NC_Phase5_2018_A18,Y
+63234,Y,Y,Y,NC,,2/27/16,2/21/17,NC_Phase_4_CentralWestNC_GEIGER_A16,Y
+63909,Y,Y,Y,NC,,2/11/17,3/24/17,NC_Phase5_2018_A18,Y
+66043,Y,Y,Y,OH,,3/10/21,4/3/21,OH_Statewide_Phase2_2020_B20,Y
+66056,Y,Y,Y,OH,,11/24/20,4/19/21,OH_Statewide_Phase2_2020_B20,Y
+66080,Y,Y,Y,OH,,1/23/21,3/29/21,OH_Statewide_Phase2_2020_B20,Y
+66150,Y,Y,Y,OH,Offset boundary edge in middle,3/21/21,4/19/21,OH_Statewide_Phase2_2020_B20,?
+66908,Y,N,Y,OH,"Missing minor gap in middle, Other data availible ",11/8/19,4/19/20,OH_Statewide_Phase1_2019_B19,Y
+67001,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+67011,Y,Y,Y,OK,,3/3/18,3/16/18,OK_3_County_FEMAR6_2017_D18,Y
+67051,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+67103,Y,Y,N,OK,Projection Issue: Gaps,12/13/16,4/17/17,USGS_LPC_OK_Woodward_UTM15_B5_2016__LAS_2018,Y
+67125,Y,Y,Y,OK,,12/13/16,2/17/17,OK_Woodward_FEMA_R6_Lidar_2016_D17,Y
+67900,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+67905,Y,Y,Y,AR,,12/15/16,1/28/17,AR_North_Corridor_FEMA_R6_Lidar_2016_D17,Y
+72004,Y,Y,Y,PA,,1/7/20,5/2/20,PA_WesternPA_2019_D20,Y
+72006,Y,Y,Y,PA,,1/7/20,5/2/20,PA_WesternPA_2019_D20,Y
+72008,Y,Y,Y,PA,,1/7/20,5/2/20,PA_WesternPA_2019_D20,Y
+72009,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72010,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72011,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72012,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72015,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72016,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72019,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72022,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72023,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72025,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,11/16/19,PA_Northcentral_2019_B19,Y
+72028,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72030,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,5/8/19,PA_Northcentral_2019_B19,Y
+72031,Y,N,N,PA,"Projection Issue: Overlap, Missing minor gap in middle, Other data availible ",3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72033,Y,Y,N,PA,Projection Issue: Overlap,3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72041,Y,Y,N,PA,Projection Issue: Overlap,3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72042,Y,Y,N,PA,Projection Issue: Overlap,3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72044,Y,Y,N,PA,Projection Issue: Overlap,3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72049,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72050,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72052,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72053,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72054,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72056,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72057,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72058,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72059,Y,Y,N,PA,Projection Issue: Overlap,3/20/19,3/28/19,PA_Northcentral_2019_B19,Y
+72060,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,4/11/19,PA_Northcentral_2019_B19,Y
+72062,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,4/11/19,PA_Northcentral_2019_B19,Y
+72063,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,4/11/19,PA_Northcentral_2019_B19,Y
+72068,Y,Y,Y,PA,,11/21/17,12/21/17,PA_South_Central_2017_D17,Y
+72069,Y,Y,Y,PA,,11/21/17,12/21/17,PA_South_Central_2017_D17,Y
+72088,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72090,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72101,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72126,Y,Y,Y,PA,,11/21/17,12/21/17,PA_South_Central_2017_D17,Y
+72127,Y,Y,Y,PA,,11/21/17,12/21/17,PA_South_Central_2017_D17,Y
+72145,Y,Y,Y,PA,,11/25/19,3/22/20,PA_WesternPA_2019_D20,Y
+72155,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72165,Y,Y,Y,PA,,11/21/17,12/21/17,PA_South_Central_2017_D17,Y
+72189,Y,Y,Y,PA,,11/18/19,3/9/20,PA_WesternPA_2019_D20,Y
+72192,Y,Y,Y,PA,,3/20/19,3/28/19,PA_Northcentral_2019_B19,Y
+72194,Y,Y,Y,PA,,11/21/17,12/21/17,PA_South_Central_2017_D17,Y
+72901,Y,Y,N,PA,Projection Issue: Overlap,3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72903,Y,Y,N,PA,Projection Issue: Overlap,3/24/19,11/23/19,PA_Northcentral_2019_B19,Y
+72904,Y,Y,N,PA,Projection Issue: Overlap,3/26/19,11/16/19,PA_Northcentral_2019_B19,Y
+80900,Y,Y,Y,SC,,1/5/20,3/20/20,SC_SavannahPeeDee_2019_B19,Y
+81029,Y,Y,Y,SD,,4/27/18,6/12/20,SD_Southwest_NRCS_SD_2018_D18,Y
+81050,Y,Y,Y,SD,,11/15/17,5/26/18,USGS_LPC_SD_NRCS_Fugro_B2_2017_LAS_2019,Y
+82007,Y,Y,Y,TN,,3/3/17,3/19/17,TN_West_Central_Lidar_2017_B17,Y
+82016,Y,Y,Y,TN,,1/31/18,4/5/18,TN_Middle_TN_Lidar_2018_B18,Y
+82042,Y,Y,Y,TN,,2/5/16,4/4/16,TN_Eastern_TN_LiDAR_2016_B16,Y
+83321,Y,Y,Y,TX,,3/3/16,10/9/17,USGS_LPC_TX_Neches_B1_2016_LAS_2018,Y
+83335,Y,Y,Y,TX,,3/3/16,10/9/17,USGS_LPC_TX_Neches_B3_2016_LAS_2018,Y
+83349,Y,Y,Y,TX,,3/3/16,10/9/17,USGS_LPC_TX_Neches_B4_2016_LAS_2018,Y
+85319,Y,Y,Y,UT,,9/14/20,11/5/20,UT_FEMA_FS_FlamingGorge_2020_B20,Y
+87002,Y,Y,Y,VT,,11/8/17,11/21/17,NY_HudsonRiverRegion_2020_A20,Y
+87005,N,N,N,VT,No data: Possibly on USGS but not searchable,NA,NA,ConnecticutRiverVT,Y
+87006,N,N,N,VT,No data: Possibly on USGS but not searchable,NA,NA,ConnecticutRiverVT,Y
+87007,N,N,N,VT,No data: Possibly on USGS but not searchable,NA,NA,ConnecticutRiverVT,Y
+87012,N,N,N,VT,No data: Possibly on USGS but not searchable,NA,NA,ConnecticutRiverVT,Y
+88007,Y,Y,Y,VA,,11/29/20,1/12/21,VA_NorthernShenandoah_2020_D20,Y
+88014,Y,Y,Y,VA,,11/3/16,4/17/17,USGS_LPC_VA_FEMA_R3_Southwest_A_2016_LAS_2018,Y
+88015,Y,Y,Y,VA,,4/14/17,5/25/18,VA_West_Chesapeake_Bay_Watershed_Lidar_2017_B17,Y
+88018,Y,Y,Y,VA,,4/14/17,5/25/18,VA_West_Chesapeake_Bay_Watershed_Lidar_2017_B17,Y
+88040,Y,Y,Y,VA,,4/14/17,12/6/17,VA_FEMA-NRCS_SouthCentral_2017_D17,Y
+88041,Y,Y,Y,VA,,4/14/17,12/7/17,VA_FEMA-NRCS_SouthCentral_2017_D17,Y
+88042,Y,Y,Y,VA,,4/14/17,12/7/17,VA_FEMA-NRCS_SouthCentral_2017_D17,Y
+88116,Y,Y,Y,VA,,11/16/17,5/24/18,VA_FEMA-NRCS_SouthCentral_2017_D17,Y
+88134,Y,Y,Y,VA,,11/3/16,4/17/17,USGS_LPC_VA_FEMA_R3_Southwest_A_2016_LAS_2018,Y
+88135,Y,Y,Y,VA,,11/3/16,4/17/17,USGS_LPC_VA_FEMA_R3_Southwest_B_2016_LAS_2018,Y
+88900,Y,Y,Y,VA,,4/14/17,5/25/18,VA_West_Chesapeake_Bay_Watershed_Lidar_2017_B17,Y
+88901,Y,Y,Y,VA,,11/18/17,11/28/17,VA_West_Chesapeake_Bay_Watershed_Lidar_2017_B17,Y
+88902,Y,Y,Y,VA,,4/14/17,5/25/18,VA_West_Chesapeake_Bay_Watershed_Lidar_2017_B17,Y
+88910,Y,Y,N,VA,Projection Issue: Overlap,12/16/19,1/7/20,VA_UpperMiddleNeck_2018_D18,Y
+88914,Y,Y,N,VA,Projection Issue: Overlap,12/16/19,1/7/20,VA_UpperMiddleNeck_2018_D18,Y
+88924,Y,Y,Y,VA,,11/3/16,4/17/17,KY_Eastern_2019_A19,Y
+89004,Y,Y,Y,WA,,3/17/16,5/28/17,WA_Western_WA_QL1_LiDAR_2016_B16,Y
+89027,Y,Y,Y,WA,,3/17/16,5/28/17,WA_Western_WA_QL1_LiDAR_2016_B16,Y
+89080,Y,Y,Y,WA,,8/15/16,9/26/16,WA_Mount_Adams_LiDAR_2016_D16,Y
+89909,Y,Y,Y,WA,,8/15/16,9/26/16,WA_Mount_Adams_LiDAR_2016_D16,Y
+90001,Y,Y,Y,WV,,11/22/16,12/28/16,WV_FEMA_R3_East_Lidar_2016_D16,Y
+90003,Y,Y,Y,WV,,11/22/16,12/28/16,WV_FEMA_R3_East_Lidar_2016_D16,Y
+90004,Y,Y,N,WV,Projection Issue: Overlap,3/11/19,4/16/19,WV_FEMAR3_Southcentral_2018_D19,Y
+90007,Y,Y,N,WV,Projection Issue: Overlap,3/11/19,4/16/19,WV_FEMAR3_Southcentral_2018_D19,Y
+90009,Y,Y,N,WV,Projection Issue: Overlap,3/11/19,4/16/19,WV_FEMAR3_Southcentral_2018_D19,Y
+90010,Y,Y,N,WV,Projection Issue: Overlap,3/11/19,4/16/19,WV_FEMAR3_Southcentral_2018_D19,Y
+90011,Y,Y,N,WV,Projection Issue: Overlap,12/8/18,12/12/18,WV_FEMAHQ_2018_D18,Y
+90023,Y,Y,N,WV,Projection Issue: Overlap,11/8/18,5/1/19,WV_FEMAHQ_2018_D18,Y
+90027,Y,Y,Y,WV,,11/22/16,12/28/16,WV_FEMA_R3_East_Lidar_2016_D16,Y
+90030,Y,Y,Y,WV,,11/22/16,12/28/16,WV_FEMA_R3_East_Lidar_2016_D16,Y
+90031,Y,Y,Y,VA,,11/4/16,4/27/17,USGS_LPC_VA_FEMA_R3_Northeast_2016_LAS_2018,Y
+90032,Y,Y,N,WV,Projection Issue: Overlap,11/8/18,5/1/19,WV_FEMAHQ_2018_D18,Y
+90048,Y,Y,N,VA,Projection Issue: Gaps,11/4/16,4/27/17,USGS_LPC_VA_FEMA_R3_Northeast_2016_LAS_2018,Y
+90149,Y,Y,N,VA,Projection Issue: Gaps,11/4/16,4/27/17,USGS_LPC_VA_FEMA_R3_Northeast_2016_LAS_2018,Y
+90150,Y,Y,Y,MD,,12/4/21,12/21/21,MD_Western_2021_D21,Y
+90902,Y,Y,Y,WV,Projection Issue: Overlap,11/8/18,5/1/19,WV_FEMAHQ_2018_D18,Y
+91004,Y,N,Y,WI,"Missing minor gap in middle, Other data availible, Slight offset at boundary",5/14/22,5/27/22,WI_12County_B22,N
+91023,Y,Y,Y,WI,,5/4/22,5/15/22,WI_12County_B22,Y
+91026,N,N,N,WI,No data: Possibly on USGS but not searchable,4/22/17,4/25/17,USGS_LPC_WI_Forest_TL_2016_LAS_2019,N
+92007,Y,Y,N,WY,"Projection Issue: Overlap, FEMA: Other data availible",7/5/19,7/23/19,WY_FEMA_East_2019_D19,Y
+92051,Y,N,Y,WY,Missing minor gap at end,8/11/20,8/25/20,WY_Southwest_2020_D20,Y
+92072,Y,Y,Y,WY,,8/11/20,8/25/20,WY_Southwest_2020_D20,Y
+92105,Y,Y,Y,WY,,8/28/20,10/13/20,WY_SouthCentral_2020_D20,Y

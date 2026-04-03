@@ -1,0 +1,92 @@
+English_Common_Name,Genus,Species,BBS_scientificName,AVONETMismatch,AVONET_NAME,ELTONMismatch,ELTON_NAME,NESTMismatch,NEST_NAME
+(Audubon's Warbler) Yellow-rumped Warbler,Setophaga,coronata audoboni,Setophaga coronata audoboni,YES,Setophaga coronata,YES,Dendroica coronata,YES,Setophaga coronata
+(Gray-headed Junco) Dark-eyed Junco,Junco,hyemalis caniceps,Junco hyemalis caniceps,YES,Junco hyemalis,YES,Junco hyemalis,YES,Junco hyemalis
+(Yellow-shafted Flicker) Northern Flicker,Colaptes,auratus auratus,Colaptes auratus auratus,YES,Colaptes auratus,YES,Colaptes auratus,YES,Colaptes auratus
+American Goldfinch,Spinus,tristis,Spinus tristis,NO,Spinus tristis,YES,Carduelis tristis,NO,Spinus tristis
+American Three-toed Woodpecker,Picoides,dorsalis,Picoides dorsalis,YES,Picoides tridactylus,NO,Picoides dorsalis,YES,Picoides tridactylus
+Bachman's Sparrow,Peucaea,aestivalis,Peucaea aestivalis,NO,Peucaea aestivalis,YES,Aimophila aestivalis,NO,Peucaea aestivalis
+Bay-breasted Warbler,Setophaga,castanea,Setophaga castanea,NO,Setophaga castanea,YES,Dendroica castanea,NO,Setophaga castanea
+Black-capped Chickadee,Poecile,atricapillus,Poecile atricapillus,NO,Poecile atricapillus,YES,Parus atricapillus,NO,Poecile atricapillus
+Black-throated Blue Warbler,Setophaga,caerulescens,Setophaga caerulescens,NO,Setophaga caerulescens,YES,Dendroica caerulescens,NO,Setophaga caerulescens
+Black-throated Green Warbler,Setophaga,virens,Setophaga virens,NO,Setophaga virens,YES,Dendroica virens,NO,Setophaga virens
+Blackburnian Warbler,Setophaga,fusca,Setophaga fusca,NO,Setophaga fusca,YES,Dendroica fusca,NO,Setophaga fusca
+Blackpoll Warbler,Setophaga,striata,Setophaga striata,NO,Setophaga striata,YES,Dendroica striata,NO,Setophaga striata
+Blue-winged Teal,Spatula,discors,Spatula discors,NO,Spatula discors,YES,Anas discors,NO,Spatula discors
+Blue-winged Warbler,Vermivora,cyanoptera,Vermivora cyanoptera,NO,Vermivora cyanoptera,YES,Vermivora chrysoptera,NO,Vermivora cyanoptera
+Boreal Chickadee,Poecile,hudsonicus,Poecile hudsonicus,NO,Poecile hudsonicus,YES,Parus hudsonicus,NO,Poecile hudsonicus
+Bullock's Oriole,Icterus,bullockii,Icterus bullockii,YES,Icterus bullockiorum,NO,Icterus bullockii,YES,Icterus bullockiorum
+California Towhee,Melozone,crissalis,Melozone crissalis,NO,Melozone crissalis,YES,Pipilo crissalis,NO,Melozone crissalis
+Calliope Hummingbird,Selasphorus,calliope,Selasphorus calliope,NO,Selasphorus calliope,YES,Stellula calliope,NO,Selasphorus calliope
+Canada Warbler,Cardellina,canadensis,Cardellina canadensis,NO,Cardellina canadensis,YES,Wilsonia canadensis,NO,Cardellina canadensis
+Canyon Towhee,Melozone,fusca,Melozone fusca,NO,Melozone fusca,YES,Pipilo fuscus,NO,Melozone fusca
+Cape May Warbler,Setophaga,tigrina,Setophaga tigrina,NO,Setophaga tigrina,YES,Dendroica tigrina,NO,Setophaga tigrina
+Carolina Chickadee,Poecile,carolinensis,Poecile carolinensis,NO,Poecile carolinensis,YES,Parus carolinensis,NO,Poecile carolinensis
+Caspian Tern,Hydroprogne,caspia,Hydroprogne caspia,NO,Hydroprogne caspia,YES,Sterna caspia,NO,Hydroprogne caspia
+Cassin's Finch,Haemorhous,cassinii,Haemorhous cassinii,NO,Haemorhous cassinii,YES,Carpodacus cassinii,NO,Haemorhous cassinii
+Cerulean Warbler,Setophaga,cerulea,Setophaga cerulea,NO,Setophaga cerulea,YES,Dendroica cerulea,NO,Setophaga cerulea
+Chestnut-backed Chickadee,Poecile,rufescens,Poecile rufescens,NO,Poecile rufescens,YES,Parus rufescens,NO,Poecile rufescens
+Chestnut-sided Warbler,Setophaga,pensylvanica,Setophaga pensylvanica,NO,Setophaga pensylvanica,YES,Dendroica pensylvanica,NO,Setophaga pensylvanica
+Chuck-will's-widow,Antrostomus,carolinensis,Antrostomus carolinensis,NO,Antrostomus carolinensis,YES,Caprimulgus carolinensis,NO,Antrostomus carolinensis
+Cinnamon Teal,Spatula,cyanoptera,Spatula cyanoptera,NO,Spatula cyanoptera,YES,Anas cyanoptera,NO,Spatula cyanoptera
+Common Gallinule,Gallinula,galeata,Gallinula galeata,NO,Gallinula galeata,YES,Gallinula chloropus,NO,Gallinula galeata
+Double-crested Cormorant,Nannopterum,auritum,Nannopterum auritum,YES,Nannopterum auritus,YES,Phalacrocorax auritus,YES,Nannopterum auritus
+Downy Woodpecker,Dryobates,pubescens,Dryobates pubescens,NO,Dryobates pubescens,YES,Picoides pubescens,NO,Dryobates pubescens
+Eastern Screech-Owl,Megascops,asio,Megascops asio,NO,Megascops asio,YES,Otus asio,NO,Megascops asio
+Eastern Whip-poor-will,Antrostomus,vociferus,Antrostomus vociferus,NO,Antrostomus vociferus,YES,Caprimulgus vociferus,NO,Antrostomus vociferus
+Evening Grosbeak,Coccothraustes,vespertinus,Coccothraustes vespertinus,YES,Hesperiphona vespertina,YES,Coccothraustes viopertinus,YES,Hesperiphona vespertina
+Flammulated Owl,Psiloscops,flammeolus,Psiloscops flammeolus,NO,Psiloscops flammeolus,YES,Otus flammeolus,NO,Psiloscops flammeolus
+Grace's Warbler,Setophaga,graciae,Setophaga graciae,NO,Setophaga graciae,YES,Dendroica graciae,NO,Setophaga graciae
+Great Egret,Ardea,alba,Ardea alba,NO,Ardea alba,YES,Casmerodius albus,NO,Ardea alba
+Green Heron,Butorides,virescens,Butorides virescens,YES,Butorides striata,NO,Butorides virescens,YES,Butorides striata
+Hairy Woodpecker,Dryobates,villosus,Dryobates villosus,YES,Leuconotopicus villosus,YES,Picoides villosus,YES,Leuconotopicus villosus
+Henslow's Sparrow,Centronyx,henslowii,Centronyx henslowii,YES,Passerculus henslowii,YES,Ammodramus henslowii,YES,Passerculus henslowii
+Hermit Warbler,Setophaga,occidentalis,Setophaga occidentalis,NO,Setophaga occidentalis,YES,Dendroica occidentalis,NO,Setophaga occidentalis
+Hooded Warbler,Setophaga,citrina,Setophaga citrina,NO,Setophaga citrina,YES,Wilsonia citrina,NO,Setophaga citrina
+House Finch,Haemorhous,mexicanus,Haemorhous mexicanus,NO,Haemorhous mexicanus,YES,Carpodacus mexicanus,NO,Haemorhous mexicanus
+Kentucky Warbler,Geothlypis,formosa,Geothlypis formosa,NO,Geothlypis formosa,YES,Oporornis formosus,NO,Geothlypis formosa
+Kirtland's Warbler,Setophaga,kirtlandii,Setophaga kirtlandii,NO,Setophaga kirtlandii,YES,Dendroica kirtlandii,NO,Setophaga kirtlandii
+Ladder-backed Woodpecker,Dryobates,scalaris,Dryobates scalaris,NO,Dryobates scalaris,YES,Picoides scalaris,NO,Dryobates scalaris
+Laughing Gull,Leucophaeus,atricilla,Leucophaeus atricilla,YES,Larus atricilla,YES,Larus atricilla,YES,Larus atricilla
+Lawrence's Goldfinch,Spinus,lawrencei,Spinus lawrencei,NO,Spinus lawrencei,YES,Carduelis lawrencei,NO,Spinus lawrencei
+Lesser Goldfinch,Spinus,psaltria,Spinus psaltria,NO,Spinus psaltria,YES,Carduelis psaltria,NO,Spinus psaltria
+Louisiana Waterthrush,Parkesia,motacilla,Parkesia motacilla,NO,Parkesia motacilla,YES,Seiurus motacilla,NO,Parkesia motacilla
+Lucy's Warbler,Leiothlypis,luciae,Leiothlypis luciae,NO,Leiothlypis luciae,YES,Vermivora luciae,NO,Leiothlypis luciae
+MacGillivray's Warbler,Geothlypis,tolmiei,Geothlypis tolmiei,NO,Geothlypis tolmiei,YES,Oporornis tolmiei,NO,Geothlypis tolmiei
+Magnolia Warbler,Setophaga,magnolia,Setophaga magnolia,NO,Setophaga magnolia,YES,Dendroica magnolia,NO,Setophaga magnolia
+Mexican Jay,Aphelocoma,wollweberi,Aphelocoma wollweberi,NO,Aphelocoma wollweberi,YES,Aphelocoma ultramarina,NO,Aphelocoma wollweberi
+Mexican Whip-poor-will,Antrostomus,arizonae,Antrostomus arizonae,NO,Antrostomus arizonae,YES,Caprimulgus vociferus,NO,Antrostomus arizonae
+Mountain Chickadee,Poecile,gambeli,Poecile gambeli,NO,Poecile gambeli,YES,Parus gambeli,NO,Poecile gambeli
+Mountain Quail,Oreortyx,pictus,Oreortyx pictus,NO,Oreortyx pictus,NO,Oreortyx pictus,NO,Oreortyx pictus
+Mourning Warbler,Geothlypis,philadelphia,Geothlypis philadelphia,NO,Geothlypis philadelphia,YES,Oporornis philadelphia,NO,Geothlypis philadelphia
+Nashville Warbler,Leiothlypis,ruficapilla,Leiothlypis ruficapilla,NO,Leiothlypis ruficapilla,YES,Vermivora ruficapilla,NO,Leiothlypis ruficapilla
+Northern Harrier,Circus,hudsonius,Circus hudsonius,NO,Circus hudsonius,YES,Circus cyaneus,NO,Circus hudsonius
+Northern Parula,Setophaga,americana,Setophaga americana,NO,Setophaga americana,YES,Parula americana,NO,Setophaga americana
+Northern Shoveler,Spatula,clypeata,Spatula clypeata,NO,Spatula clypeata,YES,Anas clypeata,NO,Spatula clypeata
+Northern Waterthrush,Parkesia,noveboracensis,Parkesia noveboracensis,NO,Parkesia noveboracensis,YES,Seiurus noveboracensis,NO,Parkesia noveboracensis
+Nuttall's Woodpecker,Dryobates,nuttallii,Dryobates nuttallii,NO,Dryobates nuttallii,YES,Picoides nuttallii,NO,Dryobates nuttallii
+Orange-crowned Warbler,Leiothlypis,celata,Leiothlypis celata,NO,Leiothlypis celata,YES,Vermivora celata,NO,Leiothlypis celata
+Pacific Wren,Troglodytes,pacificus,Troglodytes pacificus,NO,Troglodytes pacificus,YES,Troglodytes troglodytes,NO,Troglodytes pacificus
+Palm Warbler,Setophaga,palmarum,Setophaga palmarum,NO,Setophaga palmarum,YES,Dendroica palmarum,NO,Setophaga palmarum
+Pileated Woodpecker,Dryocopus,pileatus,Dryocopus pileatus,YES,Hylatomus pileatus,NO,Dryocopus pileatus,YES,Hylatomus pileatus
+Pine Siskin,Spinus,pinus,Spinus pinus,NO,Spinus pinus,YES,Carduelis pinus,NO,Spinus pinus
+Pine Warbler,Setophaga,pinus,Setophaga pinus,NO,Setophaga pinus,YES,Dendroica pinus,NO,Setophaga pinus
+Prairie Warbler,Setophaga,discolor,Setophaga discolor,NO,Setophaga discolor,YES,Dendroica discolor,NO,Setophaga discolor
+Purple Finch,Haemorhous,purpureus,Haemorhous purpureus,NO,Haemorhous purpureus,YES,Carpodacus purpureus,NO,Haemorhous purpureus
+Red-cockaded Woodpecker,Dryobates,borealis,Dryobates borealis,YES,Leuconotopicus borealis,YES,Picoides borealis,YES,Leuconotopicus borealis
+Ruby-crowned Kinglet,Corthylio,calendula,Corthylio calendula,YES,Regulus calendula,YES,Regulus calendula,YES,Regulus calendula
+Sagebrush Sparrow,Artemisiospiza,nevadensis,Artemisiospiza nevadensis,NO,Artemisiospiza nevadensis,YES,Amphispiza belli,NO,Artemisiospiza nevadensis
+Sandhill Crane,Antigone,canadensis,Antigone canadensis,NO,Antigone canadensis,YES,Grus canadensis,NO,Antigone canadensis
+Sedge Wren,Cistothorus,stellaris,Cistothorus stellaris,NO,Cistothorus stellaris,YES,Cistothorus platensis,NO,Cistothorus stellaris
+Tennessee Warbler,Leiothlypis,peregrina,Leiothlypis peregrina,NO,Leiothlypis peregrina,YES,Vermivora peregrina,NO,Leiothlypis peregrina
+Townsend's Warbler,Setophaga,townsendi,Setophaga townsendi,NO,Setophaga townsendi,YES,Dendroica townsendi,NO,Setophaga townsendi
+Varied Thrush,Ixoreus,naevius,Ixoreus naevius,NO,Ixoreus naevius,YES,Zoothera naevia,NO,Ixoreus naevius
+Virginia's Warbler,Leiothlypis,virginiae,Leiothlypis virginiae,NO,Leiothlypis virginiae,YES,Vermivora virginiae,NO,Leiothlypis virginiae
+White-headed Woodpecker,Dryobates,albolarvatus,Dryobates albolarvatus,YES,Leuconotopicus albolarvatus,YES,Picoides albolarvatus,YES,Leuconotopicus albolarvatus
+Wilson's Snipe,Gallinago,delicata,Gallinago delicata,NO,Gallinago delicata,YES,Gallinago gallinago,NO,Gallinago delicata
+Wilson's Warbler,Cardellina,pusilla,Cardellina pusilla,NO,Cardellina pusilla,YES,Wilsonia pusilla,NO,Cardellina pusilla
+Winter Wren,Troglodytes,hiemalis,Troglodytes hiemalis,NO,Troglodytes hiemalis,YES,Troglodytes troglodytes,NO,Troglodytes hiemalis
+Woodhouse's Scrub-Jay,Aphelocoma,woodhouseii,Aphelocoma woodhouseii,YES,Aphelocoma californica,YES,Aphelocoma californica,YES,Aphelocoma californica
+Yellow Warbler,Setophaga,petechia,Setophaga petechia,NO,Setophaga petechia,YES,Dendroica petechia,NO,Setophaga petechia
+Yellow-crowned Night-Heron,Nyctanassa,violacea,Nyctanassa violacea,NO,Nyctanassa violacea,YES,Nycticorax violaceus,NO,Nyctanassa violacea
+Yellow-throated Warbler,Setophaga,dominica,Setophaga dominica,NO,Setophaga dominica,YES,Dendroica dominica,NO,Setophaga dominica
+Black-throated Gray Warbler,Setophaga,nigrescens,Setophaga nigrescens,NO,Setophaga nigrescens,YES,Dendroica nigrescens,NO,Setophaga nigrescens
