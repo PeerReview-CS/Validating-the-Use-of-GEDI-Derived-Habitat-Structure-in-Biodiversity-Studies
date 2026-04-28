@@ -6,6 +6,8 @@ CSV file named "Chp3_model_data.csv" contains the final data used to run Bayesia
 
 **Further detail will be added to this repository later (after journal peer review and final approval for publication).**
 
+**Data Dryad Link:**
+Peer Review Link:http://datadryad.org/share/LINK_NOT_FOR_PUBLICATION/mtJTAjFxcU2dv4jUvdQohC7tKn-DtgSHK_JudNylmlQ 
 
 **Paper Abstract:**
 
